@@ -1,0 +1,23 @@
+# dependencies
+/node_modules
+
+# next.js build & dev caches
+/.next/
+/.next-dev/
+/out/
+
+# raw DSLR source folder (web-optimized copies live in public/images/shoots/)
+/public/images/Previous shoots/
+
+# local env files (keep secrets like GOOGLE_SHEETS_WEBHOOK_URL out of git)
+.env*.local
+.env
+
+# misc
+.DS_Store
+*.pem
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.tsbuildinfo
+next-env.d.ts
