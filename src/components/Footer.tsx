@@ -198,7 +198,17 @@ export function Footer() {
         {/* Bottom Copyright Bar */}
         <div className="mt-12 border-t border-slate-200 pt-8 text-center text-[11px] font-medium uppercase tracking-[0.15em] text-slate-500">
           <p>© 2027 SLTC MEDIA UNIT. ALL RIGHTS RESERVED.</p>
-          <p className="mt-2">DESIGNED &amp; DEVELOPED BY : GIMHAN INUPA</p>
+          <p className="mt-2">
+            DESIGNED &amp; DEVELOPED BY :{" "}
+            <a
+              href="https://www.linkedin.com/in/gimhan-inupa-samaraweera-199233375/"
+              target="_blank"
+              rel="noreferrer"
+              className="font-bold text-slate-800 transition hover:text-[#1D4ED8]"
+            >
+              GIMHAN INUPA
+            </a>
+          </p>
         </div>
       </div>
 
